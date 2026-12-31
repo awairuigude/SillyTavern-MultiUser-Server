@@ -42,6 +42,7 @@
 - `public/community.html`、`public/css/community.css`、`public/scripts/community.js`：角色广场页面。
 - `community-config/`：新用户默认配置和默认世界书。
 - `data/_community/`：角色广场公开索引、封面和角色卡。
+- [银月主题兼容修复](docs/silver-moon.md) 说明如何检查、备份和修复多用户预设里的推理前缀覆盖问题。
 - [SERVER-DEPLOYMENT.md](SERVER-DEPLOYMENT.md)：发布范围与数据安全说明。
 
 ## 上游项目
