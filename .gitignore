@@ -41,3 +41,10 @@ data/_community/*
 
 # Local transfer staging
 _remote/
+
+# Private disaster recovery artifacts
+*.gpg
+*.gpg.sha256
+*.gpg.partial.*
+*.tar.gz
+*.passphrase
